@@ -1,0 +1,37 @@
+[
+    {
+        "id": 1,
+        "email": "pranav@example.com",
+        "address": {
+            "city": "Hyderabad"
+        }
+    },
+    {
+        "id": 2,
+        "email": "wilson@example.com",
+        "address": {
+            "city": "Warangal"
+        }
+    },
+    {
+        "id": 3,
+        "email": "rohan@example.com",
+        "address": {
+            "city": "Karimnagar"
+        }
+    },
+    {
+        "id": 4,
+        "email": "sidhu@example.com",
+        "address": {
+            "city": "Nizamabad"
+        }
+    },
+    {
+        "id": 5,
+        "email": "vinesh@example.com",
+        "address": {
+            "city": "Medchal"
+        }
+    }
+]

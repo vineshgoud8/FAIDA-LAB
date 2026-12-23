@@ -1,0 +1,72 @@
+[
+    {
+        "id": 1,
+        "name": "Pranav",
+        "marks": {
+            "maths": 85,
+            "python": 92,
+            "ai": 88
+        },
+        "total": 265,
+        "percentage": 88.33,
+        "grade": "A",
+        "email": "Sincere@april.biz",
+        "city": "Gwenborough"
+    },
+    {
+        "id": 2,
+        "name": "Wilson",
+        "marks": {
+            "maths": 72,
+            "python": 68,
+            "ai": 75
+        },
+        "total": 215,
+        "percentage": 71.67,
+        "grade": "B",
+        "email": "Shanna@melissa.tv",
+        "city": "Wisokyburgh"
+    },
+    {
+        "id": 3,
+        "name": "Rohan",
+        "marks": {
+            "maths": 91,
+            "python": 95,
+            "ai": 89
+        },
+        "total": 275,
+        "percentage": 91.67,
+        "grade": "A+",
+        "email": "Nathan@yesenia.net",
+        "city": "McKenziehaven"
+    },
+    {
+        "id": 4,
+        "name": "Sidhu",
+        "marks": {
+            "maths": 55,
+            "python": 62,
+            "ai": 58
+        },
+        "total": 175,
+        "percentage": 58.33,
+        "grade": "D",
+        "email": "Julianne.OConner@kory.org",
+        "city": "South Elvis"
+    },
+    {
+        "id": 5,
+        "name": "Vinesh",
+        "marks": {
+            "maths": 88,
+            "python": 94,
+            "ai": 90
+        },
+        "total": 272,
+        "percentage": 90.67,
+        "grade": "A+",
+        "email": "Lucio_Hettinger@annie.ca",
+        "city": "Roscoeview"
+    }
+]
